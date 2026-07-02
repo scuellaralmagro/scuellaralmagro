@@ -94,15 +94,6 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 
 ---
 
-### 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=scuellaralmagro&show_icons=true&hide_border=true&theme=midnight-purple&icon_color=8B5CF6&title_color=8B5CF6" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=scuellaralmagro&layout=compact&hide_border=true&theme=midnight-purple&title_color=8B5CF6" alt="Top languages">
-</p>
-
----
-
 <p align="center">
   <b>📬 Let's talk.</b> I'm open to AI/ML engineering, LLM & agentic systems, and full-stack roles.<br>
   <a href="mailto:info@sergiocuellar.dev">info@sergiocuellar.dev</a> · <a href="https://sergiocuellar.dev">sergiocuellar.dev</a> · <a href="https://www.linkedin.com/in/sergiocuellaralmagro/">LinkedIn</a>
