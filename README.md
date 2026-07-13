@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sergio Cuéllar Almagro 👋</h1>
+<h1 align="center">Hi, I'm Sergio Cuéllar 👋</h1>
 <h3 align="center">AI / LLM Engineer — I orchestrate AI agents into systems that ship.</h3>
 
 <p align="center">
@@ -15,19 +15,19 @@
 
 ---
 
-### 🚀 About me
+### About me
 
 I'm an **AI Automation & Full-Stack Developer** who turns manual processes into scalable, **agentic AI architectures** — designing multi-agent systems and retrieval pipelines that move from prototype to **production**. I'm equally at home building robust web applications end to end, from a Postgres schema to a deployed React frontend.
 
-- 🤖 I build **agentic systems** with LangGraph & LangChain, and ground them with **RAG** over pgvector.
-- ⚙️ I automate complex, cross-department workflows with **N8N** and Python.
-- 🧠 I bring a **data-science mindset** — ML, NLP, computer vision, and analytics — to product decisions.
-- 🛠️ I ship with **AI-aided development** (Claude Code, Cursor, Antigravity) to move fast without dropping quality.
-- 🌍 Languages: Spanish (native) · English (fluent) · French (professional) · Norwegian (basic)
+- I build **agentic systems** with LangGraph & LangChain, and ground them with **RAG** over pgvector.
+- I automate complex, cross-department workflows with **N8N** and Python.
+- I bring a **data-science mindset** — ML, NLP, computer vision, and analytics — to product decisions.
+- I ship with **AI-aided development** (Claude Code, Cursor, Antigravity) to move fast without dropping quality.
+- Languages: Spanish (native) · English (fluent) · French (professional) · Norwegian (basic)
 
 ---
 
-### 🧩 Tech stack
+### Tech stack
 
 **AI / LLM**  
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -62,7 +62,7 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 
 ---
 
-### 📌 Featured projects
+### Featured projects
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
@@ -72,11 +72,11 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 | **[Airline Sentiment Analysis](https://github.com/scuellaralmagro/airline-sentiment-analysis)** | Three-model NLP bake-off (VADER vs. Naive Bayes vs. SVM) over 14,640 tweets — SVM wins at ~79%. | Python · NLTK · scikit-learn |
 | **[IBM Employee Attrition](https://github.com/scuellaralmagro/employee_attrition_ibm)** | Five-model classification study — and an honest look at why 89% accuracy is the wrong headline when only 16% of employees leave. | Python · scikit-learn · pandas |
 
-> 💬 **Try the live RAG chat** on my portfolio — it answers recruiter questions about my work, grounded in a real knowledge base: **[sergiocuellar.dev](https://sergiocuellar.dev/#ask-portfolio)**
+> **Try the live RAG chat** on my portfolio — it answers recruiter questions about my work, grounded in a real knowledge base: **[sergiocuellar.dev](https://sergiocuellar.dev/#ask-portfolio)**
 
 ---
 
-### 💼 Experience
+### Experience
 
 - **AI Automation & Backend Developer** — *Simply Trade IN / Weebu* · Nov 2025 – Mar 2026  
   RAG support agents, semantic retrieval on Supabase + pgvector, and N8N automation across departments.
@@ -87,7 +87,7 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 
 ---
 
-### 🎓 Education
+### Education
 
 - **CFGS — Web Application Development**, IES Aguadulce (2023–2026)
 - **Intensive Training in Big Data & Machine Learning** (265h), The Valley Digital Business School (2023)
@@ -95,6 +95,6 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 ---
 
 <p align="center">
-  <b>📬 Let's talk.</b> I'm open to AI/ML engineering, LLM & agentic systems, and full-stack roles.<br>
+  <b>Let's talk.</b> I'm open to AI/ML engineering, LLM & agentic systems, and full-stack roles.<br>
   <a href="mailto:info@sergiocuellar.dev">info@sergiocuellar.dev</a> · <a href="https://sergiocuellar.dev">sergiocuellar.dev</a> · <a href="https://www.linkedin.com/in/sergiocuellaralmagro/">LinkedIn</a>
 </p>
