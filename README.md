@@ -33,6 +33,7 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20%2F%20RAFT-8B5CF6?style=flat-square)
 ![pgvector](https://img.shields.io/badge/pgvector%20%2F%20HNSW-8B5CF6?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square)
@@ -64,13 +65,22 @@ I'm an **AI Automation & Full-Stack Developer** who turns manual processes into 
 
 ### Featured projects
 
+#### 🤖 AI & agentic systems
+
 | Project | What it is | Stack |
 |---------|-----------|-------|
+| **[Agentic Job Engine](https://github.com/scuellaralmagro/agentic-job-engine)** 🆕 | Local-first job search built on four LangGraph pipelines — extraction, discovery, scoring, adaptation. Tailored CVs must cite real Profile keys, so a **deterministic validator rejects anything the model invents**. Embedding prefilter + capped runs keep LLM spend in check; nothing is ever auto-applied. | LangGraph · FastAPI · SQLite + sqlite-vec · React 19 · OpenAI / Anthropic / Google |
+| **[Ask My Portfolio](https://github.com/scuellaralmagro/portfolio-rag-bot)** ⭐ [_live_](https://sergiocuellar.dev/#ask-portfolio) | The grounded RAG chat that answers questions about me on my site — a single Cloudflare Worker with SSE token streaming, eval suites, Turnstile + KV rate limits and a daily token budget. | TypeScript · Cloudflare Workers · OpenAI · pgvector |
 | **[Kynetix](https://sergiocuellar.dev/projects/kynetix)** 🔒 | Full-stack AI gym trainer & nutrition coach — streaming multi-node agent grounded by RAG, with a React PWA client. | LangGraph · FastAPI · pgvector · Redis · React |
-| **[Ask My Portfolio](https://github.com/scuellaralmagro/portfolio-rag-bot)** ⭐ [_live_](https://sergiocuellar.dev/#ask-portfolio) | The grounded RAG chat that answers questions about me on my site — a single Cloudflare Worker with SSE streaming, Turnstile + KV abuse guards. | TypeScript · Cloudflare Workers · OpenAI · Supabase |
-| **[Pneumonia Detection](https://github.com/scuellaralmagro/chest-xray-pneumonia-classifier)** | Deep-learning chest-X-ray classifier with **Grad-CAM** heatmaps for explainability. | Keras · OpenCV · MobileNetV2 |
+
+#### 📊 Machine learning & full-stack
+
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| **[Pneumonia Detection](https://github.com/scuellaralmagro/chest-xray-pneumonia-classifier)** | Deep-learning chest-X-ray classifier — scratch CNN vs. MobileNetV2 transfer learning, with **Grad-CAM** heatmaps for explainability. | Keras · OpenCV · MobileNetV2 |
 | **[Airline Sentiment Analysis](https://github.com/scuellaralmagro/airline-sentiment-analysis)** | Three-model NLP bake-off (VADER vs. Naive Bayes vs. SVM) over 14,640 tweets — SVM wins at ~79%. | Python · NLTK · scikit-learn |
 | **[IBM Employee Attrition](https://github.com/scuellaralmagro/employee_attrition_ibm)** | Five-model classification study — and an honest look at why 89% accuracy is the wrong headline when only 16% of employees leave. | Python · scikit-learn · pandas |
+| **Gym Manager** — [API](https://github.com/scuellaralmagro/gym-manager-backend) · [SPA](https://github.com/scuellaralmagro/gym-manager-frontend) | End-to-end gym management app, my DAW final-year project — token-authenticated REST API with auto-generated OpenAPI docs, and a typed React client. | Laravel 12 · PostgreSQL 17 · React 19 · TanStack Query |
 
 > **Try the live RAG chat** on my portfolio — it answers recruiter questions about my work, grounded in a real knowledge base: **[sergiocuellar.dev](https://sergiocuellar.dev/#ask-portfolio)**
 
